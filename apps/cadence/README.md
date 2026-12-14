@@ -4,9 +4,9 @@
 
 Cadence is a compact, native macOS desktop app for scheduling recurring personal workflows using plain language. Powered by your local OpenCode setup, it turns a single sentence into a reliable recurring routine and presents every run as a clean, readable table or report.
 
-| Task List | Run Report |
-| :---: | :---: |
-| ![Cadence task list in dark theme](preview0.png) | ![Cadence run report in dark theme](preview1.png) |
+![Cadence view - Task List](preview0.png)
+![Cadence view - Task Report](preview1.png)
+![Cadence view - Add New Task](preview2.png)
 
 ## Key Features
 
